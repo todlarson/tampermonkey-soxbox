@@ -7,6 +7,8 @@ and interactions are limited to collaborators. Commit directly to `main`; never 
 
 ## Privacy rules (most important)
 
+In Sox Box, a **guest** is a person in need who is receiving services from the Dulles South Food Pantry (DSFP).
+DSFP values guest privacy and respect, so we must ensure we keep guest data private.
 Sox Box holds guest data: names, birth dates, addresses, phone numbers, household members.
 None of it may enter this repo, its commit messages, issues or PRs.
 

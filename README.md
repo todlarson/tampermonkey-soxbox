@@ -59,7 +59,7 @@ pick up the update.
 
 ## Privacy
 
-Sox Box holds guest data. None of it may end up in this repo. Full rules are in [GEMINI.md](GEMINI.md).
+In Sox Box, a **guest** is a person in need who is receiving services from the Dulles South Food Pantry (DSFP). DSFP values guest privacy and respect, so we must ensure we keep guest data private—none of it may end up in this repo. Full rules are in [GEMINI.md](GEMINI.md).
 
 - Scripts handle guest data in memory only: nothing is downloaded, logged, stored, or sent elsewhere.
 - Never commit exports, saved pages, network captures or screenshots. `.gitignore` blocks the common types.
