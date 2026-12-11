@@ -42,7 +42,8 @@ pick up the update.
 - Same rules as the original: skips guests *Blocked from Receiving Help*, lists
   "Guest Name (Relationship - age)" grouped by date, youngest first.
 - Additions: child's name and "turning N", link to the guest profile, Print button,
-  dates ordered correctly across New Year.
+  dates ordered correctly across New Year, and upcoming *Approved* reservations under
+  each family (`🟢` within 7 days, `⏳` 8+ days out, `✖️` none).
 
 ## Team Zip Codes
 
