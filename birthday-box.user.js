@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Birthday Box
 // @namespace    https://dsfp.soxbox.co/
-// @version      1.2.0
+// @version      1.2.1
 // @description  Adds a "Birthday Box" report to Sox Box: children in each household with a birthday in the next N weeks and their upcoming reservations.
 // @match        https://dsfp.soxbox.co/*
 // @grant        none

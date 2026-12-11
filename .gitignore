@@ -10,6 +10,7 @@
 *.db
 *.pdf
 *.png
+!docs/checking-for-updates.png
 *.jpg
 *.jpeg
 *.webp

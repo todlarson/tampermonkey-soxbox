@@ -83,6 +83,14 @@
     word-break: break-all;
   }
   .note { color: var(--muted); font-size: 14px; }
+  .shot {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin-top: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
   a { color: var(--accent); }
 </style>
 </head>
@@ -141,6 +149,17 @@
       <li>Open the Tampermonkey dashboard and make sure the report is switched on.</li>
       <li>On a Food Bank Manager page, the Tampermonkey toolbar icon should show a number. No number means no add-ons are running there.</li>
     </ul>
+  </div>
+
+  <h2>Updating the reports</h2>
+  <div class="card">
+    <p style="color:var(--text)">Tampermonkey updates the reports automatically, usually within a day. To update right away:</p>
+    <ol>
+      <li>Click the <strong>Tampermonkey</strong> icon in your browser toolbar (top right).</li>
+      <li>Open <strong>Utilities</strong> and click <strong>Check for userscript updates</strong>.</li>
+      <li>Reload the Food Bank Manager page once the update finishes.</li>
+    </ol>
+    <img class="shot" src="checking-for-updates.png" width="375" height="460" alt="Tampermonkey menu showing the toolbar icon and Check for userscript updates under Utilities">
   </div>
 
   <h2>Your data</h2>
